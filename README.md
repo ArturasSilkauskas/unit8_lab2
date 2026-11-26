@@ -25,16 +25,16 @@ Commit message:
 ## Iteration 2
 
 What changed:
-- 
+- Replaced the summation loop with a comparison loop that initializes max to values[0] and updates max whenever a larger integer is found.
 
 What improved:
-- 
+- Arrays containing positive numbers, negative numbers, or a single element now return the exact maximum value (3 of 4 tests pass).
 
 What still failed and why:
-- 
+- testEmptyArray failed with an ArrayIndexOutOfBoundsException because accessing values[0] crashes when the array has length 0.
 
 Commit message:
-- 
+- Iteration 2: largest value implementation
 
 ---
 
