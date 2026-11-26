@@ -41,21 +41,26 @@ Commit message:
 ## Iteration 3
 
 Final behavior:
-- 
+- Returns the largest integer in the array, or Integer.MIN_VALUE if the array is empty or null.
 
 What was fixed:
-- 
+- Added a guard clause checking if values is null or empty before accessing `values[0]`, preventing an ArrayIndexOutOfBoundsException.
 
 What you learned:
-- 
+- Clear specifications and edge-case testing are essential because AI-generated code often assumes non-empty inputs unless explicitly instructed otherwise.
 
 Commit message:
-- 
+- Iteration 3: final version passing all tests
 
 ---
 
 ## Final Reflection
 
 - How did AI responses change across prompts?
+  Vague prompts caused the AI to guess a common operation (summing the array), whereas specific prompts produced the target maximum-value logic and finally handled empty-array boundary behavior.
+
 - How did testing affect your changes?
+  JUnit tests immediately revealed both the wrong behavior in Iteration 1 and the empty-array crash in Iteration 2, guiding the exact fix needed in Iteration 3.
+
 - What did version control help you understand?
+  Using separate Git commits for each iteration created a clear, traceable history of how the method evolved from an incorrect draft to a verified solution.
